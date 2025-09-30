@@ -1,24 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
     <p id="text"></p>
-    <script>
-        let text = document.getElementById("text");
-        let word = prompt("Input the word to be pluralized").toLowerCase().trim();
-        if(word.endsWith("y")){
-             text.textContent = word.replace("y", "ies")
-        } else if (word.endsWith("x") || word.endsWith("sh")) {
-              text.textContent = word + "es" 
-        } else {
-                 text.textContent = word + "s"
-        }; 
-  
-    </script>
+    <script src="index.js"></script>
 </body>
 </html>
